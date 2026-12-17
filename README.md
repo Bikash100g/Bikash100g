@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @Bikash100g
 - 👀 I’m interested in Python Programming ,Machine Learning and AI.
 - 🌱 I’m currently studying Computer Science
-- 💞️ I’m always open to collaborate with different tech startups 
+- 💞️ I’m always open to collaborate with  tech startups 
 - 📫 You can reach me via linkedIn Bikash Gharti : https://www.linkedin.com/in/bikashgharti/
 - 
 - 
